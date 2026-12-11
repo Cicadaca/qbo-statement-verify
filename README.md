@@ -13,6 +13,17 @@ Generic OCR converters, Excel Power Query, and AI chatbots frequently drop wrapp
 2. **Duplicate `FITID` & `INTU.BID` audit** on `.qbo` / `.ofx` / `.qfx` files
 3. **QuickBooks Online CSV hygiene audit** (`$` symbols, literal `0` in blank Debit/Credit columns, column presence)
 
+## Install as an AI Agent Skill (Claude Code / Cursor / OpenClaw / Antigravity)
+
+This repository ships a standard [`SKILL.md`](SKILL.md) so coding & bookkeeping agents can run local `$0.00` tie-out and `FITID` duplicate checks automatically with zero external uploads:
+
+```bash
+# Install via skills.sh CLI (Claude Code, Cursor, Codex, Antigravity, etc.)
+npx skills add Cicadaca/qbo-statement-verify
+```
+
+Or clone directly into your agent's skills directory (`~/.claude/skills/` or `.agents/skills/`).
+
 ## Quick Start
 
 ```bash
